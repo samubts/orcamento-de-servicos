@@ -1,0 +1,13 @@
+{
+  "extends": ["@arthurrios/biome-config/react"],
+  "linter": {
+    "rules": {
+      "style": {
+        "noNonNullAssertion": "off"
+      },
+      "correctness": {
+        "noUnusedVariables": "off"
+      }
+    }
+  }
+}
